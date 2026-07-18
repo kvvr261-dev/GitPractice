@@ -2,4 +2,3 @@ Hello Git
 Learning Git 
 Welcome to git
 Hi GitHub
-bye 
