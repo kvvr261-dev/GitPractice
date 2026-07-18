@@ -1,1 +1,3 @@
-welcome Git 
+Hello Git 
+Learning Git 
+Welcome git
